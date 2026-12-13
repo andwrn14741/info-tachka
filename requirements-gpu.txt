@@ -1,0 +1,12 @@
+# PyTorch с CUDA для обучения YOLO в rust_train_studio.py
+# (в venv с CPU-only torch CUDA не видна — как на скриншоте)
+#
+# Установка (Python 3.10, RTX 30xx / cu124):
+#   .venv\Scripts\pip install -r requirements-gpu.txt
+#
+# Проверка:
+#   .venv\Scripts\python.exe -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0))"
+
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch>=2.5.0
+torchvision>=0.20.0

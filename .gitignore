@@ -1,0 +1,57 @@
+# Секреты
+.env
+.env.local
+*.key
+*.pem
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Парсер и кэши
+parsed_cars/
+temp_listings/
+.cache/
+.cache/favorites.json
+*.log
+avby_final.xlsx
+avby_filtered.xlsx
+
+# Фото и датасеты (тяжёлые)
+images/
+images_4k$/
+images_sorted/
+datasets/
+negatives/
+
+# Обучение YOLO / GLM-пайплайн
+runs/
+wandb/
+*.pt
+*.onnx
+*.engine
+car_rust_hitl.pt
+
+# HITL / студия
+dsh_backup*/
+_dsh_backup*/
+
+# IDE / ОС
+.idea/
+*.iml
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*.xlsx
+~$*.docx
+
+# Временные папки агента
+agent-tools/

@@ -1,0 +1,8 @@
+# Встроенная разметка (PySide6 уже в requirements.txt):
+#   python rust_labeler.py
+#
+# Альтернатива — LabelImg:
+#   .venv\Scripts\pip install -r requirements-labelimg.txt
+#   .venv\Scripts\labelImg.exe
+
+labelImg>=1.8.6
