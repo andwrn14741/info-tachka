@@ -55,3 +55,10 @@ desktop.ini
 
 # Временные папки агента
 agent-tools/
+
+# Локальные черновики / отладка
+full_dump.txt
+inspect_out.txt
+dump_docx.py
+inspect_docx.py
+docs/KURSOVAYA_ZAPISKA.docx
