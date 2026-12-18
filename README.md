@@ -228,7 +228,7 @@ rust_train_studio.py    — GUI HITL + обучение YOLO
 glm_4k_train_pipeline.py — пайплайн разметки GLM и датасета
 rust_hitl_core.py       — константы датасета, sync
 scripts/                — вспомогательные CLI
-docs/KURSOVAYA_ZAPISKA.md — пояснительная записка
+(локально) docs/KURSOVAYA_ZAPISKA.md — пояснительная записка, в git не входит
 .env.example            — шаблон настроек (скопировать в .env)
 ```
 
@@ -256,9 +256,8 @@ docs/KURSOVAYA_ZAPISKA.md — пояснительная записка
 
 ## Документация курсовой
 
-- [docs/KURSOVAYA_ZAPISKA.md](docs/KURSOVAYA_ZAPISKA.md) — пояснительная записка  
-- [STEP1_REPORT.md](STEP1_REPORT.md) — честные метрики YOLO, split по машинам  
-- [docs/screenshots/README.md](docs/screenshots/README.md) — список скриншотов для записки  
+- `STEP1_REPORT.md` в репозитории — честные метрики YOLO, split по машинам  
+- Пояснительная записка и материалы курсовой — каталог `docs/` **только на диске**, в git не коммитится  
 
 ---
 
